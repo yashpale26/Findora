@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "48964110706",
+    "project_id": "findora-c1f70",
+    "storage_bucket": "findora-c1f70.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:48964110706:android:89efe63662473d93f4b5eb",
+        "android_client_info": {
+          "package_name": "com.example.findora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCX84PDQLEB2hhRfmVGOvKO2ipDyizoiB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
